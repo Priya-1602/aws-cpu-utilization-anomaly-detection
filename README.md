@@ -124,18 +124,6 @@ pip install -r requirements.txt
 
 ---
 
-## Future Enhancements
-
-- Memory utilization anomaly detection
-- Disk utilization monitoring
-- Network utilization monitoring
-- EventBridge scheduling
-- Historical anomaly storage
-- CloudWatch Dashboard integration
-- Severity-based alerts
-
----
-
 ## Skills Demonstrated
 
 - AWS Lambda
