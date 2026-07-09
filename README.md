@@ -17,7 +17,7 @@ A serverless machine learning solution that detects anomalous CPU utilization in
 ## Architecture
 
 <p align="center">
-  <img src="architecture.png" width="950">
+  <img src="architecture_ml.png" width="950">
 </p>
 
 ---
@@ -90,7 +90,7 @@ aws-cpu-utilization-anomaly-detection/
 ## Sample Output
 
 <p align="center">
-  <img src="sample-output.png" width="900">
+  <img src="output.png" width="900">
 </p>
 
 ---
